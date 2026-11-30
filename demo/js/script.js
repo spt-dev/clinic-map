@@ -26,17 +26,17 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
     embedClinicMapInstance3.init();
 
-    // 【surgery】
+    // 【myoki】
     const embedClinicMapInstance4 = embedClinicMap({
       parentSelector: '#clinic-list-4',
-      clinicType: 'surgery',
+      clinicType: 'myoki',
     });
     embedClinicMapInstance4.init();
 
-    // 【sururimu】
+    // 【pibujon】
     const embedClinicMapInstance5 = embedClinicMap({
       parentSelector: '#clinic-list-5',
-      clinicType: 'sururimu',
+      clinicType: 'pibujon',
     });
     embedClinicMapInstance5.init();
 
@@ -47,9 +47,23 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
     embedClinicMapInstance6.init();
 
-    // 【urology】
+    // 【surgery】
     const embedClinicMapInstance7 = embedClinicMap({
       parentSelector: '#clinic-list-7',
+      clinicType: 'surgery',
+    });
+    embedClinicMapInstance7.init();
+
+    // 【sururimu】
+    const embedClinicMapInstance8 = embedClinicMap({
+      parentSelector: '#clinic-list-8',
+      clinicType: 'sururimu',
+    });
+    embedClinicMapInstance8.init();
+
+    // 【urology】
+    const embedClinicMapInstance9 = embedClinicMap({
+      parentSelector: '#clinic-list-9',
       clinicType: 'urology',
       areaColors: [
         '#ff84afff', // 北海道・東北
@@ -61,7 +75,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         '#76d3a6ff', // 九州・沖縄
       ],
     });
-    embedClinicMapInstance7.init();
+    embedClinicMapInstance9.init();
   } catch (e) {
     console.error(e);
   }
